@@ -1,0 +1,13 @@
+Welcome to ATLAS - Advanced Technology Linked Assistant System!
+
+This file is stored inside the server's dedicated 'shared_files' directory
+and was transmitted to your client over a genuine Java TCP Socket connection.
+
+Available ATLAS Commands:
+- HELP
+- TIME
+- DATE
+- CALCULATE <num1> <operator> <num2>
+- FILE <filename>
+- STATUS
+- EXIT

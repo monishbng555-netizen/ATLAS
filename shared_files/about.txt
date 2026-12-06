@@ -1,0 +1,10 @@
+ATLAS - Advanced Technology Linked Assistant System
+Project Title: Design and Implementation of a TCP-Based Client-Server Command Assistant Using Java Socket Programming
+Course: Computer Networks (3rd Year CSE - TCP Socket Programming Lab 5 Extension)
+
+Architecture:
+- Protocol: TCP (Transmission Control Protocol)
+- Server: Java ServerSocket + multithreaded ClientHandler + CommandProcessor + FileService
+- Client: Java Socket + BufferedReader + PrintWriter + Java Swing GUI (AtlasGUI)
+
+All commands and file lookups are processed strictly on the server side.
